@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="clip_radius">16.dp</dimen>
+    <dimen name="elevation">2.dp</dimen>
+    <dimen name="item_height">72.dp</dimen>
+    <dimen name="default_padding">16.dp</dimen>
+</resources>
